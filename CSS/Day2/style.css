@@ -1,0 +1,48 @@
+/* Colors */
+
+/* Named Colors */
+h1{
+    color: greenyellow;
+}
+
+/* Hexadecimal */
+h1{
+    color: #ff0000;
+    color: #00ff00;
+    color: #0000ff;
+}
+
+/* RGB - Red Green Blue */
+h1{
+    color: rgb(203, 14, 209);
+}
+
+/* RGBA - Red Green Blue Alpha */
+h1{
+    color: rgba(34, 166, 137, 0.7);
+}
+
+/* HSL - Hue Saturation Lightness */
+h1{
+    color: hsl(124, 32%, 29%);
+}
+
+/* HSLA - Hue Saturation Lightness Alpha */
+h1{
+    color: rgba(31, 51, 10, 0.128);
+}
+
+
+/* Background Color */
+h1{
+    color: red;
+    background-color: gray;
+}
+
+
+/* Selector */
+
+/* Universal Selector */
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
