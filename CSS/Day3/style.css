@@ -1,0 +1,37 @@
+/* Universal Selector */
+/* *{
+    background-color: chartreuse;
+    color: aqua;
+} */
+
+/* ID - Selector */
+/* #id-sel{
+    color: blueviolet;
+} */
+
+/* Class - Selector */
+/* .class-sel{
+    color: red;
+} */
+
+/* Element Selector */
+/* p{
+    color: blueviolet;
+    font-size: 50px;
+    font-weight: 900;
+} */
+
+/* Descendant Selector */
+/* .desc p{
+    color: blue;
+} */
+
+/* Grouping Selector */
+/* h1,p,h3{
+    color: aqua;
+} */
+
+/* Child Selector */
+/* .child > div{
+    color: red;
+} */
