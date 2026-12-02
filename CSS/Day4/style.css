@@ -1,0 +1,50 @@
+/* Adjacent Siblings Selector */
+/* .adj h2+p{
+    color: red;
+} */
+
+/* General Siblings Selector */
+/* .gen h2~p{
+    color: red;
+} */
+
+/* Attribute Selector */
+/* [type="text"]{
+    border: 2px solid greenyellow;
+} */
+
+
+/* Background Image */
+/* *{
+    background-image: url(./icons8-css-logo-48.png);
+    background-repeat: repeat;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: no-repeat;
+} */
+/* *{
+    background-image: url(./alicia-villa-TAHX0Jx_eAs-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+ } */
+
+
+/* Border */
+/* button {
+
+    border: 5px dotted red;
+    border: 5px dashed red;
+    border: 5px solid red;
+
+    border-width: 2px;
+    border-style: dotted;
+    border-color: blueviolet;
+
+    border: none;
+    background-color: royalblue;
+    color: white;
+    border-radius: 8px;
+
+} */
