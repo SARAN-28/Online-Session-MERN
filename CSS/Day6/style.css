@@ -1,0 +1,80 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+/* Box Model */
+/* p{
+    border: 2px solid rebeccapurple;
+    height: 100px;
+    width: 200px;
+    padding: 50px;
+} */
+
+/* Box Sizing */
+/* p{
+    box-sizing: content-box;
+    box-sizing: border-box;
+    border: 2px solid rebeccapurple;
+    height: 100px;
+    width: 200px;
+    padding: 50px;
+} */
+
+
+/* Text */
+
+/* p { */
+/* Text Color */
+/* color: red; */
+
+/* Text Alignment */
+/* text-align: center;
+    text-align: left;
+    text-align: right;
+    text-align: justify; */
+
+/* Text Decoration */
+/* text-decoration: overline;
+    text-decoration: underline;
+    text-decoration: line-through;
+    text-decoration: none; */
+
+/* Text transform */
+/* text-transform: capitalize;
+    text-transform: uppercase;
+    text-transform: lowercase;
+    text-transform: none; */
+
+/* Text Spacing */
+/* letter-spacing: 5px;
+    word-spacing: 10px; */
+
+/* Text Shadow */
+/* text-shadow: 2px 3px 2px black;
+
+}    */
+
+
+/* Fonts */
+
+/* p { */
+/* Font Family */
+/* font-family: 'Courier New', Courier, monospace; */
+
+/* Font Style */
+/* font-style: normal;
+    font-style: italic;
+    font-style: oblique; */
+
+/* Font Size */
+/* font-size: 30px;
+    font-size: xx-small;
+    font-size: medium; */
+
+/* Font Weight */
+/* font-weight: 600;
+    font-weight: bolder; */
+    
+/* } */
