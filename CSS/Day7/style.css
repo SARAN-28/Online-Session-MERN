@@ -1,0 +1,53 @@
+/* Link - Pseudo Class Selector */
+/* Unvisited Link */
+/* a:link{
+    color: red;
+} */
+
+/* Visited Link */
+/* a:visited{
+    color: aqua;
+} */
+
+/* Hover */
+/* a:hover{
+    color: greenyellow;
+} */
+
+/* Active */
+/* a:active{
+    color: black;
+} */
+
+
+/* List Style */
+/* UnOrder List */
+/* ul {
+    list-style: square;
+    list-style: circle;
+    list-style: disc;
+    list-style: none;
+} */
+
+/* Ordered List */
+/* ol {
+    list-style: lower-alpha;
+    list-style: upper-alpha;
+    list-style: lower-roman;
+    list-style: upper-roman;
+    list-style: lower-greek;
+    list-style: decimal;
+    list-style: none;
+} */
+
+
+/* Table */
+/* table{
+    border: 2px solid black;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    border-collapse: separate;
+    border-collapse: collapse;
+    border-spacing: 10px;
+} */
