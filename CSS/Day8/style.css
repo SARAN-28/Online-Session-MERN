@@ -1,0 +1,73 @@
+/* Display */
+
+/* Display Block */
+/* .box1{
+    display: block;
+    background-color: lightgreen;
+}
+.box2{
+    display: block;
+    background-color: lightcyan;
+} */
+
+/* Display Inline */
+/* span{
+    display: inline;
+} */
+
+/* Display Inline-block */
+/* span{
+    display: inline-block;
+    background-color: red;
+    height: 30px;
+    width: 100%;
+} */
+
+/* Display None */
+/* h1{
+    display: none;
+    opacity: 0;
+} */
+
+/* Display Flex */
+/* .flex{
+    display: flex;
+} */
+
+/* Display Grid */
+/* .grid{
+    display: grid;
+    grid-template-columns: 100px 100px;
+} */
+
+/* Display Table */
+/* .table{
+    display: table;
+}
+.table p{
+    display: table-cell;
+    padding: 10px;
+} */
+
+/* Display Inline/Flex */
+/* .in-flex{
+    display: inline-flex;
+} */
+
+/* Display Inline/Grid */
+/* .in-grid{
+    display: inline-grid;
+    grid-template-columns: 100px 100px;
+} */
+
+
+/* FlexBox */
+
+/* FlexRow */
+/* .flex{
+    display: flex;
+    flex-direction: row;
+    flex-direction: row-reverse;
+    flex-direction: column;
+    flex-direction: column-reverse;
+} */
