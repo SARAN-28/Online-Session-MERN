@@ -1,0 +1,80 @@
+/* Flex Box */
+
+/* FlexRow */
+/* .flex{
+    display: flex;
+    flex-direction: row-reverse;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: start;
+    justify-content: end;
+    justify-content: flex-start;
+    justify-content: flex-end;
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: space-evenly;
+    
+} */
+
+/* FlexColumn */
+/* .flex{
+    display: flex;
+    flex-direction: column-reverse;
+    flex-direction: column;
+    height: 100vh;  
+    align-items: center;
+    align-items: start;
+    align-items: end;   
+    align-items: flex-start;
+    align-items: flex-end;
+    justify-content: center;
+    justify-content: start;
+    justify-content: end;
+    justify-content: space-between;
+    justify-content: space-around;
+    justify-content: space-evenly;
+} */
+
+/* Example - Justify Content & Align Item */
+/* .cl{
+    background-color: aqua;
+    height: 90px;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+} */
+
+/* Flex Example */
+/* #flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.fl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links a{
+    padding: 0px 10px;
+    text-decoration: none;
+    color: red;
+}
+.links a:hover{
+    color: greenyellow;
+    text-decoration: underline;
+} */
+
+
+/* Overflow */
+/* p{
+    height: 100px;
+    width: 200px;
+    border: 2px solid red;
+    overflow: hidden;
+    overflow: scroll;
+    overflow: visible;
+    overflow: auto;
+} */
