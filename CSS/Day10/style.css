@@ -1,0 +1,133 @@
+/* Flex Wrap */
+/* .wrap {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+}
+
+.box1 {
+    height: 250px;
+    width: 250px;
+    background-color: red;
+}
+
+.box2 {
+    height: 250px;
+    width: 250px;
+    background-color: gold;
+}
+
+.box3 {
+    height: 250px;
+    width: 250px;
+    background-color: pink;
+}
+
+.box4 {
+    height: 250px;
+    width: 250px;
+    background-color: blue;
+} */
+
+
+/* Flex Grow */
+/* .grow {
+    display: flex;
+    height: 250px;
+    width: 100%;
+    background-color: black;
+}
+
+.box1 {
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    margin-top: 25px;
+    flex-grow: 5;
+}
+
+.box2 {
+    height: 200px;
+    width: 200px;
+    background-color: gold;
+    margin-top: 25px;
+}
+
+.box3 {
+    height: 200px;
+    width: 200px;
+    background-color: pink;
+    margin-top: 25px;
+    flex-grow: 15;
+}
+
+.box4 {
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    margin-top: 25px;
+    flex-grow: 3;
+} */
+
+
+/* Flex Shrink */
+/* .fshrink {
+    display: flex;
+    height: 100px;
+    width: 900px;
+    border: 2px solid rebeccapurple;
+}
+
+.shrink {
+    flex-basis: 200px;
+}
+
+.box1 {
+    background-color: green;
+    flex-shrink: 8;
+}
+
+.box2 {
+    background-color: purple;
+    flex-shrink: 5;
+}
+
+.box3 {
+    background-color: yellow;
+    flex-shrink: 23;
+} */
+
+
+/* Flex Order */
+/* .forder {
+    display: flex;
+    height: 100px;
+    width: 700px;
+    border: 2px solid black;
+}
+
+.order {
+    flex-basis: 500px;
+}
+
+.box1 {
+    background-color: green;
+    order: 2;
+}
+
+.box2 {
+    background-color: purple;
+    order: 4;
+}
+
+.box3 {
+    background-color: yellow;
+    order: 1;
+}
+
+.box4 {
+    background-color: red;
+    order: 3;
+} */
