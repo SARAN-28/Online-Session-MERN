@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 50px;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    gap: 5px;
+    height: 100vh;
+}
+
+.header {
+    grid-area: header;
+    background-color: red;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: yellow;
+}
+
+.main {
+    grid-area: main;
+    background-color: green;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: blue;
+}
+
+.container>div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
