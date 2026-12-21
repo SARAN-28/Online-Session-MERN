@@ -1,0 +1,119 @@
+/* Pseudo Elements */
+
+/* Before */
+/* h1::before{
+    content: "HTML:";
+} */
+
+/* After */
+/* h1::after{
+    content: " - It is used to creat structure the webpage";
+} */
+
+/* First Letter */
+/* p::first-letter{
+    color: red;
+    font-size: 60px;
+    font-weight: 900;
+} */
+
+/* First Line */
+/* p::first-line{
+    color: red;
+    font-style: italic;
+    font-size: 30px;
+} */
+
+/* Selection */
+/* ::selection{
+    background-color: black;
+    color: green;
+} */
+
+/* Placeholder */
+/* input::placeholder{
+    color: aqua;
+    font-style: italic;
+} */
+
+/* Marker */
+/* li::marker{
+    color: red;
+    font-size: 50px;
+} */
+
+/* BackDrop */
+/* dialog::backdrop{
+    background-color: rgba(0,0,0,0.5);
+} */
+
+
+/* Transitions */
+/* button{
+    background-color: royalblue;
+    padding: 20px 80px;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer; */
+
+/* Transition Syntax */
+/* transition: property duration timing-function; */
+
+/* Linear - Same Speed */
+/* transition: background 1s linear; */
+
+/* ease - slow-fast-slow */
+/* transition: background 3s ease; */
+
+/* ease-in - slow-fast */
+/* transition: background 3s ease-in; */
+
+/* ease-out - fast-slow */
+/* transition: background 3s ease-out; */
+
+/* ease-in-out - slow-fast-slow - smoothness*/
+/* transition: background 3s ease-in-out; */
+
+/* }
+
+button:hover{
+    background-color: greenyellow;
+} */
+
+
+/* Transform */
+/* button {
+    background-color: royalblue;
+    padding: 20px 80px;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: greenyellow; */
+
+/* Zoom Out */
+/* transform: scale(0.5) */
+
+/* Zoom In */
+/* transform: scale(1.5) */
+
+/* Move Right */
+/* transform: translateX(200px); */
+
+/* Move Down */
+/* transform: translateY(10px); */
+
+/* Ṃove Left */
+/* transform: translateX(-200px); */
+
+/* Move Top */
+/* transform: translateY(-10px); */
+
+/* } */
