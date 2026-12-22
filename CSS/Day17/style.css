@@ -1,0 +1,106 @@
+/* Animations */
+
+/* Identifier - Move */
+/* .box {
+    height: 100px;
+    width: 100px;
+    background-color: greenyellow; */
+
+/* animation: move 1s infinite; */
+/* animation: name duration timing-function delay iteration-count direction fill-mode; */
+/* animation: move 1s ease-in-out 1s infinite alternate forwards; */
+
+/* Direction */
+/* animation: move 1s ease-in-out infinite alternate;
+    animation: move 1s ease-in-out infinite alternate-reverse;
+    animation: move 1s ease-in-out infinite reverse;
+    animation: move 1s ease-in-out infinite normal; */
+
+/* Fill Mode */
+/* animation: move 1s ease-in-out forwards;
+    animation: move 1s ease-in-out backwards;
+    animation: move 1s ease-in-out both;
+    animation: move 1s ease-in-out none;
+
+} */
+
+/* @keyframes identifiers */
+/* @keyframes move {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+} */
+
+/* Identifier - Zoom */
+/* .box {
+    position: relative;
+    top: 100px;
+    left: 100px;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+
+    animation: zoom 1s ease-in-out infinite alternate;
+}
+
+@keyframes zoom {
+    from {
+        transform: scale(0.5);
+    }
+
+    to {
+        transform: scale(2.5);
+        background-color: chartreuse;
+    }
+} */
+
+/* Identifier - Spin */
+/* .box {
+    position: relative;
+    top: 100px;
+    left: 100px;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+
+    animation: spin 1s ease-in-out infinite alternate;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+        background-color: chartreuse;
+    }
+} */
+
+/* Use ALL */
+/* .box {
+    position: relative;
+    top: 100px;
+    left: 100px;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+
+    animation: animate 1s ease-in-out infinite alternate;
+}
+
+@keyframes animate {
+    from {
+        transform: translateX(0) scale(0.5) rotate(0deg);
+    }
+
+    to {
+        transform: translateX(200px) scale(2.5) rotate(180deg);
+        background-color: chartreuse;
+        border-radius: 50%;
+    }
+} */
