@@ -1,0 +1,138 @@
+/* Responsive Desing and Media Query */
+
+/* Fluid Grid */
+/* .container{
+    width: 500px;
+    background-color: red;
+}
+.container{
+    width: 80%;
+    background-color: red;
+} */
+
+/* Flexible Image */
+/* img {
+    max-width: 100%;
+    height: auto;
+} */
+
+
+/* Media Query */
+/* @media (conditions){
+    css rules
+} */
+
+/* Width */
+/* Max-Width */
+/* @media (max-width: 320px) {
+    body {
+        background-color: red;
+    }
+} */
+
+/* Min-Width */
+/* @media(min-width: 321px) {
+    body {
+        background-color: blue;
+    }
+} */
+
+/* Orientation */
+/* Landscape */
+/* @media (orientation: landscape) {
+    body {
+        background-color: green;
+    }
+} */
+
+/* Portrait */
+/* @media (orientation: portrait) {
+    body {
+        background-color: blue;
+    }
+} */
+
+
+/* Combining Condition */
+/* @media (min-width: 600px) and (max-width: 1200px) {
+    body{
+        background-color: aqua;
+    }
+} */
+
+
+/* Media Query Example */
+/* .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.box{
+    padding: 40px 20px;
+    color: white;
+    text-align: center;
+    background-color: blue;
+    font-size: 40px;
+}
+
+@media screen and (max-width: 720px){
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .box{
+        background-color: aqua;
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 320px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+    .box{
+        background-color: red;
+        font-size: 10px;
+    }
+} */
+
+
+/* Device Type */
+/* Screen */
+/* @media screen{
+    .hi{
+        font-size: 30px;
+    }
+} */
+/* Print */
+/* @media print{
+    .hi{
+        font-size: 34px;
+    }
+} */
+
+
+/* Responsive Typography */
+/* 0.5rem = 8px
+1rem = 16px
+2rem = 32px */
+
+/* .box{
+    font-size: 20px;
+    padding: 16px;
+}
+.box{
+    font-size: 1.25rem;
+    padding: 1rem;
+} */
+
+
+/* Box Shadow */
+/* .shadow {
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    border-radius: 15%;
+}
+
+.shadow:hover {
+    box-shadow: 0px 2px 20px rgba(0, 0, 0, 0.5);
+} */
